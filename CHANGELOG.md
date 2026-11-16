@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026111601)
+
+- New: the course confirmation email has a formatted HTML version with the site logo, a button in the theme's brand colour and the full link below it. It is built from the same text, so customised language strings still apply, and themes can override the template `auth_coursereturn/email_confirmation_html`. The plain-text version is unchanged.
+
 ## 1.1.0 (2026111600)
 
 - New: explicit confirmation. The link in the email opens a page that names the course, says what confirming does and shows a partly hidden email address; only its **Confirm and go to the course** button confirms the account. It no longer submits itself with JavaScript, so neither mail scanners nor link previews can confirm the account, and the user explicitly accepts the course and, if automatic enrolment is on, the enrolment request.

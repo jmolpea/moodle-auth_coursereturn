@@ -88,6 +88,26 @@ final class course_email_test extends \advanced_testcase {
     }
 
     /**
+     * The HTML version keeps the text, turns the link into a button and escapes the course name.
+     */
+    public function test_email_html_version(): void {
+        $this->resetAfterTest();
+        set_config('brandcolor', '#00a8d6', 'theme_boost');
+        $course = $this->getDataGenerator()->create_course(['fullname' => 'Stats & <more>']);
+        $user = $this->signup_user('htmlmail');
+        $message = email::build_confirmation($user, $course);
+        $link = email::confirmation_link($user);
+        $this->assertStringContainsString('href="' . s($link) . '"', $message->html);
+        $this->assertStringContainsString('Open the confirmation page', $message->html);
+        $this->assertStringContainsString('Stats &amp; ', $message->html);
+        $this->assertStringNotContainsString('&amp;amp;', $message->html);
+        $this->assertStringNotContainsString('<more>', $message->html);
+        $this->assertStringNotContainsString('Open the confirmation page', $message->text);
+        $this->assertSame('#1d2125', email::readable_text_colour('#00a8d6'));
+        $this->assertSame('#ffffff', email::readable_text_colour('#0f6cbf'));
+    }
+
+    /**
      * The course is checked for the new account, so it is named even when anonymous
      * visitors cannot list courses (site forces users to log in).
      */

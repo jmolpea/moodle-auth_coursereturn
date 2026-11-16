@@ -76,6 +76,7 @@ $string['diagnostics'] = 'Registration and course return diagnostics';
 $string['diagnostics_desc'] = 'Administrators only. This page does not change accounts, confirm links or expose passwords or tokens. Inspect a test account to distinguish configuration, saved course and login state.';
 $string['diagnostics_interpretation'] = 'An unconfirmed account without an original course lost its destination before the email was sent. A confirmed account has already used its link or was confirmed by an administrator: reusing the link will not log in again. Temporary destinations are removed after completing the return, so their later absence does not prove a failure. A valid pending course can be resumed through normal login. Enable automatic enrolment to enrol automatically. Zero failed email events does not prove delivery: check the mail server logs, the spam folder and greylisting.';
 $string['diagnosticsvalue'] = 'Value';
+$string['emailbutton'] = 'Open the confirmation page';
 $string['emailconfirmation_course'] = 'Hi {$a->firstname},
 
 A new account has been requested at "{$a->sitename}" with your email address, to access the course "{$a->coursename}".

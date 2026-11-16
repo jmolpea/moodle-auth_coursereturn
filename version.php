@@ -25,11 +25,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'auth_coursereturn';
-$plugin->version = 2026111600;
+$plugin->version = 2026111601;
 $plugin->requires = 2024100700;
 $plugin->supported = [405, 503];
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = '1.1.0';
+$plugin->release = '1.1.1';
 $plugin->dependencies = [
     'auth_email' => 2024100700,
     'enrol_self' => 2024100700,

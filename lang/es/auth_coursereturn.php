@@ -76,6 +76,7 @@ $string['diagnostics'] = 'Diagnóstico de registro y retorno al curso';
 $string['diagnostics_desc'] = 'Solo administradores. Esta página no cambia la cuenta, no confirma enlaces y no muestra contraseñas ni tokens. Consulte la cuenta de prueba para distinguir la configuración, el curso guardado y el inicio de sesión.';
 $string['diagnostics_interpretation'] = 'Si la cuenta está sin confirmar y no hay curso original, el destino se perdió antes de enviar el email. Si está confirmada, el enlace ya se utilizó o un administrador confirmó la cuenta: reutilizarlo no inicia sesión otra vez. Tras completar el retorno se borran los destinos temporales, por lo que su ausencia posterior no demuestra un fallo. Un curso pendiente vigente permite retomar el destino al iniciar sesión normalmente. Active la matriculación automática para matricular automáticamente. Cero eventos de email fallido no demuestra la entrega: revise los registros del servidor de correo, la carpeta de spam y el greylisting.';
 $string['diagnosticsvalue'] = 'Valor';
+$string['emailbutton'] = 'Abrir la página de confirmación';
 $string['emailconfirmation_course'] = 'Hola, {$a->firstname}:
 
 Se ha solicitado una cuenta nueva en «{$a->sitename}» con su dirección de email para acceder al curso «{$a->coursename}».
