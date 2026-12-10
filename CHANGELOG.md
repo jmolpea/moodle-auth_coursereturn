@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 (2026121000)
+
+- Fix: the HTML template of the course confirmation email no longer uses obsolete HTML attributes (`width`, `cellpadding`, `cellspacing`, `border`, `align`, `bgcolor`); the same layout is now set with inline styles, so the template passes Moodle's Mustache lint. The email looks the same and the plain-text version is unchanged.
+
 ## 1.1.1 (2026111601)
 
 - New: the course confirmation email has a formatted HTML version with the site logo, a button in the theme's brand colour and the full link below it. It is built from the same text, so customised language strings still apply, and themes can override the template `auth_coursereturn/email_confirmation_html`. The plain-text version is unchanged.
